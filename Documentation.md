@@ -1,9 +1,8 @@
 # Getting started
 
-* [Setting up ElasticSearch](#)
+* [Setting up ElasticSearch](https://github.com/jptoto/log4net.ElasticSearch/wiki/Setting-Up-ElasticSearch)
 * [Creating a Log Index](#)
 * [Configuring your project](#)
 * [Searching errors](#)
 * [Analyzers](#)
 * [NEST](#)
-
