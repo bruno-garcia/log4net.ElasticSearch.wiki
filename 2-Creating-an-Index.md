@@ -6,4 +6,4 @@ There are a lot of options and theory for creating ElasticSearch indexes but for
 * By running the .bat file, an index called "log" will be created on your local ElasticSearch instance. You can see the instance by hitting the "refresh" button on the elasticsearch-head plugin gui.
 * ElasticSearch is "multi-tenant" which means it can search across one or many indices at once. You may consider making an index for each application, module, or environment you're monitoring such as "log_production", "log_staging", etc. For now, we'll just write everything to the "log" index.
 
-> Next [Configuring your project](#)
+> Next [Configuring your project](https://github.com/jptoto/log4net.ElasticSearch/wiki/3-Configuring-Your-Project)
