@@ -12,4 +12,4 @@ Setting up ElasticSearch varies by platform but it runs on just about anything. 
 ### Further Configuration
 The default installation of ElasticSearch is quite usable but has some unfriendly defaults. I recommend this excellent [ElasticSearch Pre-flight Checklist](http://asquera.de/opensource/2012/11/25/elasticsearch-pre-flight-checklist/) post about customizing some basic settings which you can find in `c:\elasticsearch\config`
 
-> Next, let's [create your first log index](https://github.com/jptoto/log4net.ElasticSearch/wiki/Creating-an-Index)
+> Next, let's [create your first log index](https://github.com/jptoto/log4net.ElasticSearch/wiki/2-Creating-an-Index)
