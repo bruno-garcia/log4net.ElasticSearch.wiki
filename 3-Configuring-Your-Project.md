@@ -1,0 +1,1 @@
+### Basic log4net Configuration
