@@ -2,7 +2,7 @@
 
 Setting up ElasticSearch varies by platform but it runs on just about anything. First you'll need to install Java. Recent versions of ES recommend Java 7. For now, we'll install it on Windows. 
 
-* Download and install Java 7 from Oracle. Once done, make sure to create a `JAVA_HOME` environment variable in your settings to point to your Java install directory. `C:\Program Files\Java\jre7` for example.
+* Download and install [Java 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html) from Oracle. Once done, make sure to create a `JAVA_HOME` environment variable in your settings to point to your Java install directory. `C:\Program Files\Java\jre7` for example.
 * [Rui Lopes](https://github.com/rgl) was nice enough to start producing ES install packages for Windows which makes the process very simple and even installs ES as a Windows Service. You can find the latest installers [here](http://ruilopes.com/elasticsearch-setup/).
 * Assuming you install ElasticSearch into `c:\elasticsearch`, open a cmd window and cd to your `c:\elasticsearch\bin` folder.
 * Next we'll install the _head plugin to we can have a nice gui interface into what's going on. From the folder you're currently in type: `plugin -install mobz/elasticsearch-head` This will automatically download and install the latest version of the elasticsearch-head plugin.
