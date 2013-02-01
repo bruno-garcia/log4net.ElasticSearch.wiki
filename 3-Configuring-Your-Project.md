@@ -31,4 +31,4 @@ log4net.ElasticSearch uses connection string formats similar to regular database
 
 You can download a [simple example](https://github.com/jptoto/log4net.ElasticSearch.Sample) which is a full implementation of what was described above.
 
-> Next: Searching on error messages
+> Next: [Searching on error messages](https://github.com/jptoto/log4net.ElasticSearch/wiki/4-Searching-Errors)
