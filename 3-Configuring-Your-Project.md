@@ -10,12 +10,13 @@ log4net Has a lot of configuration options. If you're unfamiliar with the detail
 * Search the "Online" section for `log4net.ElasticSearch`. Searching on "elasticsearch" will only yield a few results, one of which will be log4net.ElasticSearch.
 * Install the log4net.ElasticSearch package. You'll notice that the library depends on NEST which in depends on JSON.Net. JSON.Net is a popular library so version conflicts can sometimes occur between projects where libraries are not updated regularly.
 
-### Editing AssemblyInfo.cs
+### Editing AssemblyInfo.cs (for non ASP.NET Projects)
 * Open your AssemblyInfo.cs file under Properties of your project and add:
 1. `using log4net.Config;` to your usings
 2. `[assembly: log4net.Config.XmlConfigurator(Watch = true)]` at the bottom with your other assembly attributes. This tells log4net to look for its configuration in your app.config file.
+* If you're using an ASP.NET project, add `log4net.Config.XmlConfigurator.Configure();` to the `Application_Start()` method in your Global.asax file.
 
-### Editing App.config
+### Editing App.config or Web.config
 * log4net has many configuration options. For now we'll stick with a basic configuration and you can derive more information in the tutorial mentioned earlier.
 * Use the [App.config.sample](https://github.com/jptoto/log4net.ElasticSearch/blob/master/scripts/App.config.sample) included with the repo to setup your app.config file. If you've already got some declarations in your configuration, add the log4net appender information accordingly.
 
