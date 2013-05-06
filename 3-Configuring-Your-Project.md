@@ -14,6 +14,8 @@ log4net Has a lot of configuration options. If you're unfamiliar with the detail
 * Open your AssemblyInfo.cs file under Properties of your project and add:
 1. `using log4net.Config;` to your usings
 2. `[assembly: log4net.Config.XmlConfigurator(Watch = true)]` at the bottom with your other assembly attributes. This tells log4net to look for its configuration in your app.config file.
+
+### Configuration for ASP.NET Projects
 * If you're using an ASP.NET project, add `log4net.Config.XmlConfigurator.Configure();` to the `Application_Start()` method in your Global.asax file.
 
 ### Editing App.config or Web.config
