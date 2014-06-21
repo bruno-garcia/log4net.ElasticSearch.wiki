@@ -21,6 +21,7 @@ log4net Has a lot of configuration options. If you're unfamiliar with the detail
 ### Editing App.config or Web.config
 * log4net has many configuration options. For now we'll stick with a basic configuration and you can derive more information in the tutorial mentioned earlier.
 * Use the [App.config.sample](https://github.com/jptoto/log4net.ElasticSearch/blob/master/scripts/App.config.sample) included with the repo to setup your app.config file. If you've already got some declarations in your configuration, add the log4net appender information accordingly.
+* In order to have a new log index created daily, add `rolling=true` to the connection string as shown in the App.config.sample example file.
 
 ### Connection Strings
 log4net.ElasticSearch uses connection string formats similar to regular database connection strings. In fact you can specify a different one for each appender you add. The format:
