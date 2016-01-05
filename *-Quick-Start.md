@@ -2,7 +2,7 @@
 
 This quick start assumes you've already got [Elasticsearch](https://www.elastic.co/products/elasticsearch) installed on your local computer or network.
 
-log4net has a lot of configuration options and you should read the [full documentation](http://logging.apache.org/log4net/release/manual/configuration.html) at the log4net site. Below will cover what you need to get started using log4net.ElasticSearch today.
+[log4net](https://logging.apache.org/log4net/) has a lot of configuration options and you should read the [full documentation](http://logging.apache.org/log4net/release/manual/configuration.html) at the [log4net site](https://logging.apache.org/log4net/). Below will cover what you need to get started using log4net.ElasticSearch today.
 
 Start by creating a .NET project and open the App.config file. Modify it like the example below. (For ASP.NET projects, modify the web.config instead) Be sure to add the new `<configSection>` first, just below the opening `<configuration>` tag.
 
@@ -34,4 +34,33 @@ Start by creating a .NET project and open the App.config file. Modify it like th
         </log4net>
     </configuration>
 
-Open the AssemblyInfo.
+Modify the `<connectionString>` node to match the server location/IP of your Elasticsearch server.
+
+Open the AssemblyInfo.cs file under the project properties and add this line at the end:
+`[assembly: log4net.Config.XmlConfigurator(Watch = true)]`
+
+For ASP.NET projects, in either `ApplicationStart()` or other startup task class method, add:
+`log4net.Config.XmlConfigurator.Configure();`
+
+Next we'll need to install the log4net.ElasticSearch Nuget package. Open your package manager console or the Nuget UI and install the package. Installing log4net.ElasticSearch will automatically install log4net as a dependency. 
+
+`Install-Package log4net.ElasticSearch`
+
+Now that you've got log4net.ElasticSearch installed, you should be able to log your first message. Modify the Program.cs file accordingly:
+
+	using log4net;
+
+	namespace ConsoleApplication1
+	{
+	    class Program
+	    {
+	        private static readonly ILog _log = LogManager.GetLogger(typeof(Program));
+
+	        static void Main(string[] args)
+	        {
+	            _log.Error("kaboom!", new ApplicationException("shit went down and it wasn't good"));
+	        }
+	    }
+	}
+
+It is not strictly required to setup an index on Elasticsearch ahead of time, one will be created automatically when you log messages to the server. Index and template creation are covered in the documentation.
