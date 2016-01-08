@@ -1,1 +1,1 @@
-test
+Setting up a .NET project to work with log4net.ElasticSearch isn't much different than setting up any other log4net appender. Most of the differences are in the appender settings.
