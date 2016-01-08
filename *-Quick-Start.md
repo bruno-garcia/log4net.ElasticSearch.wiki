@@ -1,5 +1,3 @@
-### Quick Start
-
 This quick start assumes you've already got [Elasticsearch](https://www.elastic.co/products/elasticsearch) installed on your local computer or network.
 
 [log4net](https://logging.apache.org/log4net/) has a lot of configuration options and you should read the [full documentation](http://logging.apache.org/log4net/release/manual/configuration.html) at the [log4net site](https://logging.apache.org/log4net/). Below will cover what you need to get started using log4net.ElasticSearch today.
