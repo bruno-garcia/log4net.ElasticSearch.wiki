@@ -53,19 +53,21 @@ Next we'll need to install the log4net.ElasticSearch Nuget package. Open your pa
 ### Get Logging
 Now that you've got log4net.ElasticSearch installed, you should be able to log your first message. Modify the Program.cs file accordingly:
 
-	using log4net;
+```c#
+using log4net;
 
-	namespace ConsoleApplication1
-	{
-	    class Program
-	    {
-	        private static readonly ILog _log = LogManager.GetLogger(typeof(Program));
+namespace ConsoleApplication1
+{
+    class Program
+    {
+        private static readonly ILog _log = LogManager.GetLogger(typeof(Program));
 
-	        static void Main(string[] args)
-	        {
-	            _log.Error("kaboom!", new ApplicationException("shit went down and it wasn't good"));
-	        }
-	    }
-	}
+        static void Main(string[] args)
+        {
+            _log.Error("kaboom!", new ApplicationException("shit went down and it wasn't good"));
+        }
+    }
+}
+```
 
 It is not strictly required to setup an index on Elasticsearch ahead of time, one will be created automatically when you log messages to the server. Index and template creation are covered in the documentation.
