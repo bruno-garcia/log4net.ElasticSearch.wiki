@@ -47,7 +47,7 @@ Modify the `<connectionString>` node to match the server location/IP of your Ela
 Open the AssemblyInfo.cs file under the project properties and add this line at the end:
 
 ```c#
-[assembly: log4net.Config.XmlConfigurator(Watch = true)]`
+[assembly: log4net.Config.XmlConfigurator(Watch = true)]
 ```
 or if you've got an external config file
 
