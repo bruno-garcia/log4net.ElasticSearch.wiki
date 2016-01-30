@@ -35,20 +35,39 @@ Start by creating a .NET project and open the `app.config` file. Modify it like 
 </configuration>
 ```
 
-Modify the `<connectionString>` node to match the server location/IP of your Elasticsearch server.
+Alternatively you can create your own `configuration.xml` file and then reference it directly in the AssemblyInfo.cs file (see below)
+> Remember to set the properties of an external configuration.xml file so that it will be copied to the bin folder of your project. It must be present with the other assemblies.
+
+### Settings
+Modify the `<connectionString>` node to match the server location/IP of your Elasticsearch server. If you're using [Elasticsearch Shield](https://www.elastic.co/products/shield), add the `user` and `password` settings respectively. If you'd like to have new indexes created daily, add the `rolling=true` field.
+
+>For a full explanation of the [appender settings](https://github.com/jptoto/log4net.ElasticSearch/wiki/02-Appender-Settings), see the [next section](https://github.com/jptoto/log4net.ElasticSearch/wiki/02-Appender-Settings) of documentation.
 
 ### Modify AssemblyInfo.cs
 Open the AssemblyInfo.cs file under the project properties and add this line at the end:
-`[assembly: log4net.Config.XmlConfigurator(Watch = true)]`
+
+```c#
+[assembly: log4net.Config.XmlConfigurator(Watch = true)]`
+```
+or if you've got an external config file
+
+```c#
+[assembly: log4net.Config.XmlConfigurator(ConfigFile = "configuration.xml", Watch = true)]`
+```
 
 ### For ASP.NET Projects
 For ASP.NET projects, in either `ApplicationStart()` or other startup task class method, add:
-`log4net.Config.XmlConfigurator.Configure();`
+
+```c#
+log4net.Config.XmlConfigurator.Configure();`
+```
 
 ### Install log4net.ElasticSearch
 Next we'll need to install the log4net.ElasticSearch Nuget package. Open your package manager console or the Nuget UI and install the package. Installing log4net.ElasticSearch will automatically install log4net as a dependency. 
 
-`Install-Package log4net.ElasticSearch`
+```powershell
+PS> Install-Package log4net.ElasticSearch`
+```
 
 ### Get Logging
 Now that you've got log4net.ElasticSearch installed, you should be able to log your first message. Modify the Program.cs file accordingly:
