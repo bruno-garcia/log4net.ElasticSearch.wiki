@@ -23,7 +23,7 @@ Start by creating a .NET project and open the `app.config` file. Modify it like 
             <connectionString value="Scheme=https;User=username;Pwd=password;Server=localhost;Index=log;Port=9200;rolling=true"/>
             <lossy value="false" />
             <evaluator type="log4net.Core.LevelEvaluator">
-                    <threshold value="ALL" />
+                    <threshold value="ERROR" />
             </evaluator>
             <bufferSize value="100" />
         </appender>
