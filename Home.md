@@ -1,6 +1,6 @@
 # Getting started
 
-* [Project Setup](https://github.com/jptoto/log4net.ElasticSearch/wiki/Project-Setup)
+* [Basic Project Setup](https://github.com/jptoto/log4net.ElasticSearch/wiki/Basic-Project-Setup)
 * [Appender Settings](https://github.com/jptoto/log4net.ElasticSearch/wiki/2-Creating-an-Index)
 * [Example Configurations](https://github.com/jptoto/log4net.ElasticSearch/wiki/3-Configuring-Your-Project)
 * [Performance Considerations](https://github.com/jptoto/log4net.ElasticSearch/wiki/4-Searching-Errors)
