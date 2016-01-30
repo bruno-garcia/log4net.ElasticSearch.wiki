@@ -59,7 +59,7 @@ The evaluator is a final check for events that are about to be discarded in a lo
 ```xml
 <root>
     <level value="ALL"/>
-        <appender-ref ref="ElasticSearchAppender" />
+    <appender-ref ref="ElasticSearchAppender" />
 </root>
 ```
 The `<root>` is where, in log4net, you specify which appenders should be used per log level and per namespace. More information is available in the [log4net configuration](https://logging.apache.org/log4net/release/manual/configuration.html) docs. If you'd like to log all messages to Elasticsearch, you can leave the configuration as shown here.
