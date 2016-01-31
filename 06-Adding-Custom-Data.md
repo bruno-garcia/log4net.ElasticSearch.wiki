@@ -17,4 +17,4 @@ newException.Data.Add("SystemUserID", "User43");
 _log.Error("Something broke.", newException);
 ```
 
-You can see this example in action in the sample application.
+You can see this example in action in the [sample application.](https://github.com/jptoto/log4net.ES.Example)
