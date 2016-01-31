@@ -89,4 +89,4 @@ namespace ConsoleApplication1
 }
 ```
 
-It is not strictly required to setup an index on Elasticsearch ahead of time, one will be created automatically when you log messages to the server. Index and template creation are covered in the documentation.
+It is not strictly required to setup an index on Elasticsearch ahead of time, one will be created automatically when you log messages to the server. [Index and template creation are covered in the Elasticsearch documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.1/indices-templates.html).
