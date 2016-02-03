@@ -24,4 +24,4 @@ That setting will tell log4net not to "fix" any of the volatile data thereby spe
 </appender>
 ```
 
-This issue isn't documented very well in log4net but for a complete explanation of the options and solutions, please see [this excellent StackOverflow post](https://stackoverflow.com/questions/11319319/log4net-bufferingforwardingappender-performance-issue/11351400#11351400). It details how you may try adding _some_ of the fixed data back in if you need it if it doesn't affect performance.
+This issue isn't documented very well in log4net but for a complete explanation of the options and solutions, please see [this excellent StackOverflow post](https://stackoverflow.com/questions/11319319/log4net-bufferingforwardingappender-performance-issue/11351400#11351400 ). It details how you may try adding _some_ of the fixed data back in if you need it if it doesn't affect performance.
