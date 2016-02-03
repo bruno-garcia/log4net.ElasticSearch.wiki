@@ -2,9 +2,6 @@
 
 ```xml
 <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch">
-    <layout type="log4net.Layout.PatternLayout,log4net">
-        <param name="ConversionPattern" value="%d{ABSOLUTE} %-5p %c{1}:%L - %m%n" />
-    </layout>
     <connectionString value="Server=localhost;Index=log;"/>
     <bufferSize value="0" />
 </appender>
@@ -16,9 +13,6 @@ This is the most basic appender you can setup. The `<connectionString>` contains
 
 ```xml
 <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch">
-    <layout type="log4net.Layout.PatternLayout,log4net">
-        <param name="ConversionPattern" value="%d{ABSOLUTE} %-5p %c{1}:%L - %m%n" />
-    </layout>
     <connectionString value="Scheme=https;User=username;Pwd=password;Server=es-log-01;Index=log;Port=9200"/>
     <bufferSize value="0" />
 </appender>
@@ -30,9 +24,6 @@ If you're using a 3rd party hosted Elasticsearch solution, or are securing your 
 
 ```xml
 <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch">
-    <layout type="log4net.Layout.PatternLayout,log4net">
-        <param name="ConversionPattern" value="%d{ABSOLUTE} %-5p %c{1}:%L - %m%n" />
-    </layout>
     <connectionString value="Server=es-log-01;Index=log;Port=9200;rolling=true"/>
     <lossy value="false" />
     <evaluator type="log4net.Core.LevelEvaluator">
