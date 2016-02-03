@@ -14,9 +14,6 @@ Below is an example appender configuring for log4net.Elasticsearch added an an A
     <log4net>
         <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch">
         <!-- for .NET 40 <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch.Net40">-->
-            <layout type="log4net.Layout.PatternLayout,log4net">
-                <param name="ConversionPattern" value="%d{ABSOLUTE} %-5p %c{1}:%L - %m%n" />
-            </layout>
             <connectionString value="Scheme=https;User=username;Pwd=password;Server=localhost;Index=log;Port=9200;rolling=true"/>
             <lossy value="false" />
             <evaluator type="log4net.Core.LevelEvaluator">
