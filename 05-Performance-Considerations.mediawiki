@@ -15,7 +15,11 @@ That setting will tell log4net not to "fix" any of the volatile data thereby spe
 ```xml
 <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch">
     <connectionString value="Server=localhost;Index=log;"/>
-    <bufferSize value="0" />
+    <lossy value="false" />
+    <evaluator type="log4net.Core.LevelEvaluator">
+        <threshold value="ERROR" />
+    </evaluator>
+    <bufferSize value="100" />
     <Fix value="0"/>
 </appender>
 ```
