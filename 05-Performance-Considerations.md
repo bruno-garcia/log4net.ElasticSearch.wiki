@@ -14,9 +14,6 @@ That setting will tell log4net not to "fix" any of the volatile data thereby spe
 
 ```xml
 <appender name="ElasticSearchAppender" type="log4net.ElasticSearch.ElasticSearchAppender, log4net.ElasticSearch">
-    <layout type="log4net.Layout.PatternLayout,log4net">
-        <param name="ConversionPattern" value="%d{ABSOLUTE} %-5p %c{1}:%L - %m%n" />
-    </layout>
     <connectionString value="Server=localhost;Index=log;"/>
     <bufferSize value="0" />
     <Fix value="0"/>
