@@ -28,7 +28,7 @@ _log.Error("Something broke.", newException);
 		"timeStamp": "2016-02-12T20:11:41.5864254Z",
 		"message": "Something broke.",
 		"messageObject": {},
-		"exception": {                                                  <=== Exception Object
+		"exception": {                                          <-- Exception Object
 			"Type": "System.Exception",
 			"Message": "There was a system error",
 			"HelpLink": null,
@@ -36,8 +36,8 @@ _log.Error("Something broke.", newException);
 			"HResult": -2146233088,
 			"StackTrace": null,
 			"Data": {
-				"CustomProperty": "CustomPropertyValue",        <=== Custom field data
-				"SystemUserID": "User43"                        <=== Custom field data
+				"CustomProperty": "CustomPropertyValue",        <-- Custom field data
+				"SystemUserID": "User43"                        <-- Custom field data
 			},
 			"InnerException": null
 		},
