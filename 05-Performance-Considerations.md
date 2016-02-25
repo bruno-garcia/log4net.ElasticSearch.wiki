@@ -1,4 +1,4 @@
->THIS IS IMPORTANT
+> THIS IS IMPORTANT
 
 Because log4net.ElasticSearch inherits from the `BufferingAppenderSkeleton` class, there is a potential "gotcha" that will reduce performance, potentially drastically, in a high volume application. 
 
