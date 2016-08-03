@@ -25,3 +25,6 @@ That setting will tell log4net not to "fix" any of the volatile data thereby spe
 ```
 
 This issue isn't documented very well in log4net but for a complete explanation of the options and solutions, please see       [this excellent StackOverflow post](https://stackoverflow.com/questions/11319319/log4net-bufferingforwardingappender-performance-issue/11351400#11351400) . It details how you may try adding _some_ of the fixed data back in if you need it if it doesn't affect performance.
+
+### log4net Calls are Blocking
+Calls to log4net are blocking on the log4net side and log4net.Elasticsearch does not use asynchronous or background threads to make http calls in order to maintain .NET 4.0 support (for now). If your Elasticsearch server is not available to receive a log call, you may see significant performance issues.
